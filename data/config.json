@@ -1,0 +1,27 @@
+{
+  "seed": 7,
+  "emission_lambda": 0.35,
+  "reroute_interval_s": 30,
+  "dispatch_interval_s": 10,
+  "vehicles": [
+    {
+      "id": "AMB1",
+      "start_node": "H1",
+      "fuel": "diesel"
+    },
+    {
+      "id": "AMB2",
+      "start_node": "H1",
+      "fuel": "hybrid"
+    }
+  ],
+  "sla_seconds": {
+    "P0": 480,
+    "P1": 900,
+    "P2": 1800
+  },
+  "policies": {
+    "respect_green_zones": true,
+    "ev_green_zone_discount": 0.7
+  }
+}

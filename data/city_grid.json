@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "H1",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "X1",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "id": "X2",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "id": "X3",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "id": "X4",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "id": "X5",
+      "x": 0,
+      "y": 1
+    }
+  ],
+  "edges": [
+    {
+      "u": "H1",
+      "v": "X1",
+      "distance_km": 1.0,
+      "speed_kmh": 40,
+      "green_zone": true
+    },
+    {
+      "u": "X1",
+      "v": "X2",
+      "distance_km": 1.0,
+      "speed_kmh": 30,
+      "bottleneck": true
+    },
+    {
+      "u": "X2",
+      "v": "X3",
+      "distance_km": 1.0,
+      "speed_kmh": 50
+    },
+    {
+      "u": "X3",
+      "v": "X4",
+      "distance_km": 1.0,
+      "speed_kmh": 30,
+      "construction": true
+    },
+    {
+      "u": "X4",
+      "v": "X5",
+      "distance_km": 1.0,
+      "speed_kmh": 30
+    },
+    {
+      "u": "X5",
+      "v": "H1",
+      "distance_km": 1.0,
+      "speed_kmh": 40
+    },
+    {
+      "u": "X1",
+      "v": "X4",
+      "distance_km": 1.4,
+      "speed_kmh": 35,
+      "green_zone": false
+    }
+  ]
+}

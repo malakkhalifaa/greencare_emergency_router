@@ -1,0 +1,23 @@
+[
+  {
+    "id": "T1",
+    "origin": "H1",
+    "dest": "X3",
+    "priority": "P0",
+    "ready_at": 0
+  },
+  {
+    "id": "T2",
+    "origin": "X5",
+    "dest": "H1",
+    "priority": "P1",
+    "ready_at": 60
+  },
+  {
+    "id": "T3",
+    "origin": "X2",
+    "dest": "X4",
+    "priority": "P2",
+    "ready_at": 120
+  }
+]
